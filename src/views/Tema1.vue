@@ -352,8 +352,8 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t1/img27.png", alt="" style="width: 350px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Asia y África").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Concentran gran parte de la población caprina mundial. Países como India, China, Pakistán, Bangladesh, Nigeria y Sudán cuentan con importantes inventarios, y esta actividad contribuye a la seguridad alimentaria y a la economía de las comunidades, especialmente en regiones áridas y semiáridas.
             .row(titulo="Europa").ajuste-cajaAcordion.ajuste-vineta
@@ -437,7 +437,7 @@
               .row.justify-content-center.align-items-center
                 .col-xl-6.mb-4
                   h4 Razas lecheras
-                  p.mb-0 Se caracterizan por su alta producción de leche, buena conformación de la glándula mamaria y elevada eficiencia alimenticia. Se utilizan principalmente en sistemas especializados de producción láctea; entre ellas se encuentran #[b <i>Saanen</i>, Alpina Francesa, <i>Toggenburg</i> y <i>La Mancha</i>].
+                  p.mb-0 Se caracterizan por su alta producción de leche, buena conformación de la glándula mamaria y elevada eficiencia alimenticia. Se utilizan principalmente en sistemas especializados de producción láctea; entre ellas se encuentran #[b #[i Saanen], Alpina Francesa, #[i Toggenburg] y #[i La Mancha]].
                 .col-xl-6
                   figure
                     img(src='@/assets/curso/temas/t1/img35.png', alt='' style="max-width: 500px").m-auto 
@@ -481,7 +481,7 @@
               .row.justify-content-center.align-items-center
                 .col-xl-6.mb-4
                   h4 <i>Boer</i>
-                  p.mb-0 Raza originaria de Sudáfrica con aptitud para #[b carne]. Presenta rápido crecimiento, gran desarrollo muscular y alto rendimiento en channel.
+                  p.mb-0 Raza originaria de Sudáfrica con aptitud para #[b carne]. Presenta rápido crecimiento, gran desarrollo muscular y alto rendimiento en canal.
                 .col-xl-6
                   figure
                     img(src='@/assets/curso/temas/t1/img40.png', alt='' style="max-width: 500px").m-auto 
@@ -680,10 +680,10 @@
       .tarjeta--container.row.justify-content-center.mb-5.m-0(data-aos="zoom-in")
         .col-xl-6.col-md-10.tarjeta.color-acento-contenido.p-5.mb-4.mb-lg-0.text-white
           h2 Zonas cálidas y secas
-          p.mb-0 En el Caribe y los valles interandinos predominan la #[b Anglo Nubian, <i>Boer</i> y las razas criollas], debido a su rusticidad y tolerancia al calor. Estas características favorecen su adaptación a condiciones ambientales de mayor temperatura.
+          p.mb-0 En el Caribe y los valles interandinos predominan la #[b Anglo Nubian, #[i Boer] y las razas criollas], debido a su rusticidad y tolerancia al calor. Estas características favorecen su adaptación a condiciones ambientales de mayor temperatura.
         .col-xl-6.col-md-10.tarjeta.color-primario.p-5
           h2 Zonas templadas y frías
-          p.mb-0  En algunas áreas de la región Andina se adaptan razas lecheras como #[b <i>Saanen</i>, Alpina Francesa, <i>Toggenburg</i> y La Mancha], particularmente en sistemas semiintensivos e intensivos.
+          p.mb-0  En algunas áreas de la región Andina se adaptan razas lecheras como #[b #[i Saanen], Alpina Francesa, #[i Toggenburg] y La Mancha], particularmente en sistemas semiintensivos e intensivos.
       p.mb-0 La selección de razas adaptadas a las condiciones locales favorece el bienestar animal, la eficiencia productiva y la reducción de costos relacionados con el manejo sanitario y nutricional. 
       Separador
       #t_1_3.titulo-segundo.color-acento-contenido(data-aos="fade-right")
@@ -700,7 +700,7 @@
         img.titulo-tercer-nivel__icon(src='@/assets/curso/temas/t1/img2.svg')
         h3.titulo-tercer-nivel__text.mb-0.px-0.py-2 Concepto e importancia
       p Las #[b Buenas Prácticas Ganaderas (BPG)] comprenden las acciones destinadas a producir alimentos de origen animal bajo criterios de calidad e inocuidad, mediante el manejo adecuado de los animales, las instalaciones, la alimentación, la sanidad, la bioseguridad y el ambiente.
-      p.mb-5 Su implementación permite prevenir enfermedades, reducir riesgos de contaminación, optimizar los procesos productivos y fortalecer la sostenibilidad de la explotación caprina. Sus principales son:
+      p.mb-5 Su implementación permite prevenir enfermedades, reducir riesgos de contaminación, optimizar los procesos productivos y fortalecer la sostenibilidad de la explotación caprina. Sus principales beneficios son:
       .bg-slider.mb-5
         .px-5
           .ajuste-slider(data-aos="zoom-in")
@@ -1132,8 +1132,8 @@
             .col-xl-auto(data-aos="fade-right")
               figure.d-none.d-xl-block
                 img(src="@/assets/curso/temas/t1/img85.png", alt="" style="width: 500px").m-auto
-            .col-xl
-              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+            .col-xl(data-aos="fade-left")
+              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
                 .row(titulo="Salud y longevidad").ajuste-cajaAcordion.ajuste-vineta
                   p.mb-3 Las condiciones adecuadas de alimentación, alojamiento, sanidad y manejo favorecen la salud de los caprinos y contribuyen a prolongar su permanencia productiva dentro del sistema.
                 .row(titulo="Producción").ajuste-cajaAcordion.ajuste-vineta
@@ -1190,7 +1190,7 @@
       p.mb-5 La aplicación conjunta de estos principios proporciona la base para evaluar las condiciones de los animales y establecer acciones de mejora.
       .titulo-tercer-nivel.mb-5(data-aos="fade-right")
         img.titulo-tercer-nivel__icon(src='@/assets/curso/temas/t1/img2.svg')
-        h3.titulo-tercer-nivel__text.mb-0.px-0.py-2 Las cinco libertades
+        h3.titulo-tercer-nivel__text.mb-0.px-0.py-2 Las cinco libertades del bienestar animal
       p.mb-5 A continuación, se presenta un video que explica las Cinco Libertades del bienestar animal y su aplicación en la producción caprina, destacando las principales prácticas que contribuyen a garantizar condiciones adecuadas de alimentación, alojamiento, sanidad, comportamiento y manejo.
       figure(data-aos="zoom-in").mb-5
         .video
@@ -1424,8 +1424,8 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t1/img99.png", alt="" style="width: 500px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Control perimetral").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Comprende el cercado de la explotación y el uso de un portón de acceso controlado. Estas medidas permiten delimitar el predio y regular el ingreso a las áreas de producción.
             .row(titulo="Desinfección en accesos").ajuste-cajaAcordion.ajuste-vineta
@@ -1629,43 +1629,57 @@
                   .row.justify-content-center.mb-3
                     .col-8
                       img(src='@/assets/curso/temas/t1/img108.svg' style="max-width: 90px").m-auto
-                  h4.mb-3.estilo-text Objetivos y protocolos de ingreso
+                  .row.bg-c1
+                    .col-12
+                      h4.mb-3.estilo-text Objetivos y protocolos de ingreso
                   p.mb-0.text-center Definen los propósitos del programa y las medidas que deben aplicarse para controlar el acceso de personas, animales y otros posibles factores de riesgo al predio.
                 .tarjeta.color-acento-botones.p-4
                   .row.justify-content-center.mb-3
                     .col-8
                       img(src='@/assets/curso/temas/t1/img109.svg' style="max-width: 90px").m-auto
-                  h4.mb-3.estilo-text Limpieza y desinfección
+                  .row.bg-c1
+                    .col-12
+                      h4.mb-3.estilo-text Limpieza y desinfección
                   p.mb-0.text-center Establecen los procedimientos para mantener las condiciones higiénicas de instalaciones, equipos y áreas relacionadas con el manejo de los animales.
                 .tarjeta.color-acento-botones.p-4
                   .row.justify-content-center.mb-3
                     .col-8
                       img(src='@/assets/curso/temas/t1/img110.svg' style="max-width: 90px").m-auto
-                  h4.mb-3.estilo-text Manejo sanitario
+                  .row.bg-c1
+                    .col-12
+                      h4.mb-3.estilo-text Manejo sanitario
                   p.mb-0.text-center Integra las acciones sanitarias, el programa de vacunación y el programa de desparasitación requeridos para prevenir y controlar problemas de salud.
                 .tarjeta.color-acento-botones.p-4
                   .row.justify-content-center.mb-3
                     .col-8
                       img(src='@/assets/curso/temas/t1/img111.svg' style="max-width: 90px").m-auto
-                  h4.mb-3.estilo-text Control de plagas
+                  .row.bg-c1
+                    .col-12
+                      h4.mb-3.estilo-text Control de plagas
                   p.mb-0.text-center Define las medidas de prevención, seguimiento y control destinadas a reducir la presencia de organismos que pueden intervenir en la transmisión de enfermedades.
                 .tarjeta.color-acento-botones.p-4
                   .row.justify-content-center.mb-3
                     .col-8
                       img(src='@/assets/curso/temas/t1/img112.svg' style="max-width: 90px").m-auto
-                  h4.mb-3.estilo-text Residuos y cadáveres
+                  .row.bg-c1
+                    .col-12
+                      h4.mb-3.estilo-text Residuos y cadáveres
                   p.mb-0.text-center Establece procedimientos para el manejo y disposición de los residuos generados y de las mortalidades producidas en la explotación.
                 .tarjeta.color-acento-botones.p-4
                   .row.justify-content-center.mb-3
                     .col-8
                       img(src='@/assets/curso/temas/t1/img113.svg' style="max-width: 90px").m-auto
-                  h4.mb-3.estilo-text Plan de contingencia
+                  .row.bg-c1
+                    .col-12
+                      h4.mb-3.estilo-text Plan de contingencia
                   p.mb-0.text-center Contiene las acciones previstas para responder frente a situaciones que puedan representar un riesgo sanitario para el hato.
                 .tarjeta.color-acento-botones.p-4
                   .row.justify-content-center.mb-3
                     .col-8
                       img(src='@/assets/curso/temas/t1/img114.svg' style="max-width: 90px").m-auto
-                  h4.mb-3.estilo-text Capacitación del personal
+                  .row.bg-c1
+                    .col-12
+                      h4.mb-3.estilo-text Capacitación del personal
                   p.mb-0.text-center Comprende la formación necesaria para que las personas responsables apliquen correctamente los procedimientos y medidas establecidas en el plan.
       .row.justify-content-center.align-items-center.mb-5
         .col-xl.mb-4.mb-lg-0
@@ -1688,16 +1702,16 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t1/img99.png", alt="" style="width: 500px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Ley 1774 de 2016").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Reconoce a los animales como seres sintientes y establece disposiciones relacionadas con su protección y bienestar.
-            .row(titulo="Ley 84 de 1989").ajuste-cajaAcordion.ajuste-vineta
-              p.mb-3 Establece el Estatuto Nacional de Protección de los Animales y contempla disposiciones orientadas a su protección.
+            .row(titulo="Ley 84 de 1989, modificada en lo pertinente por la Ley 2455 de 2025").ajuste-cajaAcordion.ajuste-vineta
+              p.mb-3 Referente del Estatuto Nacional de Protección de los Animales que reúne disposiciones orientadas a su protección conforme al marco normativo actualizado.
             .row(titulo="Resolución ICA 067449 de 2020").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Establece requisitos relacionados con la certificación en #[b Buenas Prácticas Ganaderas (BPG)] para la producción de especies destinadas al consumo humano.
-            .row(titulo="Resolución ICA 136 de 2020").ajuste-cajaAcordion.ajuste-vineta
-              p.mb-3 Contempla aspectos sanitarios y de bioseguridad aplicables a los predios pecuarios.
+            .row(titulo="Resolución 000136 de 2020").ajuste-cajaAcordion.ajuste-vineta
+              p.mb-3 Adopta manuales de condiciones de bienestar animal para especies de producción, incluidas ovinas y caprinas, expedida por el Ministerio de Agricultura y Desarrollo Rural.
             .row(titulo="Normas y directrices de la Organización Mundial de Sanidad Animal (OMSA)").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Constituyen referentes relacionados con la sanidad, la bioseguridad y el bienestar animal.
             .row(titulo="Decreto 1071 de 2015").ajuste-cajaAcordion.ajuste-vineta

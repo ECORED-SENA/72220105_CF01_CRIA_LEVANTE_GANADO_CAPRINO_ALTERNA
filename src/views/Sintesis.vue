@@ -2,11 +2,11 @@
   .curso-main-container.pb-3
     BannerInterno(icono="fas fa-sitemap" titulo="Síntesis")
     .container.tarjeta.tarjeta--blanca.p-4.p-md-5
-      p A continuación, se presenta una síntesis de la temática estudiada en el componente formativo. .
+      p A continuación, se presenta una síntesis de la temática estudiada en el componente formativo.
       .row.justify-content-center
         .col-lg-10.mb-5.bgs.p-4.brad
           figure
-            img(src="@/assets/curso/sintesis.svg", alt=" ")
+            img(src="@/assets/curso/sintesis.svg", alt="Síntesis sobre producción y alimentación caprina que organiza los principales componentes del manejo caprino: sistemas productivos, razas e instalaciones, buenas prácticas ganaderas y bienestar animal, bioseguridad, nutrición y recursos forrajeros, incluyendo aspectos de selección, reproducción, sanidad, alimentación, manejo de praderas y condición corporal.")
         .col-auto
           a.anexo.mb-5(:href="obtenerLink('/downloads/Sintesis.pdf')" target="_blank")
             .anexo__icono

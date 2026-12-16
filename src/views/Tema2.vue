@@ -32,8 +32,8 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t2/img3.png", alt="" style="width: 400px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Crecimiento y desarrollo").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Una alimentación adecuada favorece el crecimiento de los animales y permite atender las necesidades nutricionales asociadas con el desarrollo corporal.
             .row(titulo="Producción").ajuste-cajaAcordion.ajuste-vineta
@@ -159,13 +159,13 @@
       .titulo-tercer-nivel.mb-5(data-aos="fade-right")
         img.titulo-tercer-nivel__icon(src='@/assets/curso/temas/t1/img2.svg')
         h3.titulo-tercer-nivel__text.mb-0.px-0.py-2 Factores que afectan los requerimientos nutricionales
-      p.mb-5 Los requerimientos nutricionales no son iguales para todos los animales. Su determinación debe considerar factores propios del caprino, las condiciones ambientales, la disponibilidad de alimentos y las características del sistema productivo. Los #[b principales factores que influyen en la productividad del sistema caprino] y sus efectos se presentan a continuación:
+      p.mb-5 Los requerimientos nutricionales no son iguales para todos los animales. Su determinación debe considerar factores propios del caprino, las condiciones ambientales, la disponibilidad de alimentos y las características del sistema productivo. Los principales factores que influyen en los requerimientos nutricionales de los caprinos se presentan a continuación:
       .row.align-items-center.mb-3
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t2/img3.png", alt="" style="width: 400px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Edad y peso corporal").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Los animales jóvenes presentan necesidades asociadas con el crecimiento y requieren aportes adecuados de proteína y energía. El peso corporal también influye en la cantidad de nutrientes requerida.
             .row(titulo="Raza y nivel de producción").ajuste-cajaAcordion.ajuste-vineta
@@ -179,8 +179,8 @@
             .row(titulo="Forrajes disponibles").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 La calidad, cantidad y disponibilidad estacional de los forrajes determinan el aporte de nutrientes y la necesidad de implementar estrategias de suplementación.
       .row.align-items-center.mb-5
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
+        .col-xl(data-aos="fade-right")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Sistema de producción").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Los sistemas extensivos, semiintensivos e intensivos presentan diferentes condiciones de alimentación, disponibilidad de recursos y niveles de manejo.
             .row(titulo="Clima").ajuste-cajaAcordion.ajuste-vineta
@@ -531,8 +531,8 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t2/img3.png", alt="" style="width: 400px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Desnutrición y obesidad").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Se relacionan con aportes insuficientes o excesivos de nutrientes y pueden alterar la condición corporal, el desempeño productivo y la reproducción.
             .row(titulo="Acidosis ruminal").ajuste-cajaAcordion.ajuste-vineta
@@ -638,7 +638,9 @@
               .col-7
                 figure.mb-4(data-aos="fade-right")
                   img(src='@/assets/curso/temas/t2/img48.svg', alt="" style="max-width: 90px").m-auto
-              h4.text-center Bebederos automáticos
+              .row.bg-c1
+                .col-12
+                  h4.text-center Bebederos automáticos
               p.mb-0.text-center Permiten disponer de agua de manera continua y facilitan el acceso de los animales cuando cuentan con mantenimiento y funcionamiento adecuados.
         .col-xl-4.col-md-9.mb-4.mb-lg-0(data-aos="zoom-in")
           .caja-5.h-100.color-5
@@ -646,7 +648,9 @@
               .col-7
                 figure.mb-4(data-aos="fade-right")
                   img(src='@/assets/curso/temas/t2/img49.svg', alt="" style="max-width: 90px").m-auto
-              h4.text-center Tanques elevados
+              .row.bg-c1
+                .col-12
+                  h4.text-center Tanques elevados
               p.mb-0.text-center Permiten almacenar y distribuir el agua hacia los puntos de suministro establecidos dentro de la explotación.
         .col-xl-4.col-md-9(data-aos="zoom-in")
           .caja-5.h-100.color-5
@@ -654,7 +658,9 @@
               .col-7
                 figure.mb-4(data-aos="fade-left")
                   img(src='@/assets/curso/temas/t2/img50.svg', alt="" style="max-width: 90px").m-auto
-              h4.text-center Redes de distribución
+              .row.bg-c1
+                .col-12
+                  h4.text-center Redes de distribución
               p.mb-0.text-center Conducen el agua hacia los diferentes puntos de abastecimiento y facilitan su disponibilidad en las áreas destinadas a los animales.
       .row.justify-content-center.mb-5
         .col-xl-4.col-md-9.mb-4.mb-lg-0(data-aos="zoom-in")
@@ -663,7 +669,9 @@
               .col-7
                 figure.mb-4(data-aos="fade-right")
                   img(src='@/assets/curso/temas/t2/img51.svg', alt="" style="max-width: 90px").m-auto
-              h4.text-center Bebederos móviles
+              .row.bg-c1
+                .col-12
+                  h4.text-center Bebederos móviles
               p.mb-0.text-center Facilitan el suministro en áreas donde los animales cambian de ubicación o donde se requiere trasladar periódicamente el punto de abastecimiento.
         .col-xl-4.col-md-9(data-aos="zoom-in")
           .caja-5.h-100.color-5
@@ -671,7 +679,9 @@
               .col-7
                 figure.mb-4(data-aos="fade-left")
                   img(src='@/assets/curso/temas/t2/img52.svg', alt="" style="max-width: 90px").m-auto
-              h4.text-center Captación y almacenamiento de agua lluvia
+              .row.bg-c1
+                .col-12
+                  h4.text-center Captación y almacenamiento de agua lluvia
               p.mb-0.text-center Constituyen una alternativa para almacenar recurso hídrico y complementar los sistemas de abastecimiento disponibles en la explotación.
       .bloque-texto-g.color-acento-contenido.p-3.p-sm-4.p-md-5.mb-0(data-aos="zoom-in")
         .bloque-texto-g__img(
